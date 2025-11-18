@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Revoluce | Úvod</title>
+    <meta name="description" content="Vše o umělé inteligenci a jejím dopadu na společnost">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2563eb",
+                        secondary: "#1e40af"
+                    },
+                    fontFamily: {
+                        sans: ['Roboto', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans bg-gray-50">
+    <header class="bg-white shadow-md">
+        <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="index.html" class="text-2xl font-bold text-primary">AI Revoluce</a>
+            <ul class="flex space-x-6">
+                <li><a href="index.html" class="font-medium hover:text-primary">Úvod</a></li>
+                <li><a href="aplikace.html" class="font-medium hover:text-primary">Aplikace</a></li>
+                <li><a href="etika.html" class="font-medium hover:text-primary">Etika</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container mx-auto px-4 py-8">
+        <section class="mb-12">
+            <h1 class="text-4xl font-bold text-gray-900 mb-6">Vítejte ve světě umělé inteligence</h1>
+            <p class="text-lg text-gray-700 mb-6">Umělá inteligence (AI) mění způsob, jakým žijeme, pracujeme a komunikujeme. Tento web vám přináší nejnovější informace o této revoluční technologii.</p>
+            <img src="images/cybersecurity_NicoElNino-AlamyStockPhoto.jpg" alt="AI technologie v akci" class="small img">
+        </section>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold text-primary mb-3">Co je AI?</h2>
+                <p class="text-gray-700">Umělá inteligence je schopnost strojů napodobovat lidské kognitivní funkce jako učení a řešení problémů.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold text-primary mb-3">Proč je důležitá?</h2>
+                <p class="text-gray-700">AI má potenciál řešit komplexní problémy a zlepšit efektivitu v mnoha odvětvích.</p>
+            </div>
+            <div class="bg-white p-6 rounded-lg shadow-md">
+                <h2 class="text-xl font-bold text-primary mb-3">Budoucnost AI</h2>
+                <p class="text-gray-700">Očekává se, že AI bude hrát klíčovou roli ve vědě, medicíně a každodenním životě.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between">
+                <div class="mb-6 md:mb-0">
+                    <h3 class="text-xl font-bold mb-4">AI Revoluce</h3>
+                    <p class="text-gray-300">Vzdělávací portál o umělé inteligenci</p>
+                </div>
+                <div>
+                    <h3 class="text-xl font-bold mb-4">Rychlé odkazy</h3>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-300 hover:text-white">Úvod</a></li>
+                        <li><a href="aplikace.html" class="text-gray-300 hover:text-white">Aplikace AI</a></li>
+                        <li><a href="etika.html" class="text-gray-300 hover:text-white">Etika AI</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="mt-8 pt-6 border-t border-gray-700 text-center text-gray-400">
+                <p>Tvořeno Deepsite AI</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
