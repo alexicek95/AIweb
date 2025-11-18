@@ -1,6 +1,6 @@
 # AI Revoluce - Web o umělé inteligenci
 
-Tento web byl vytvořen pomocí AI nástroje DeepSite AI a obsahuje 3 stránky o tématu umělé inteligence. Jen obrázjy byly přidaný ručně.
+Tento web byl vytvořen pomocí AI nástroje DeepSite AI a obsahuje 3 stránky o tématu umělé inteligence. Jen obrázky byly přidaný ručně.
 
 ## Použité technologie
 
